@@ -1,0 +1,2 @@
+2026-05-08T09:19:26+0530 INFO bot.orders order_payload payload={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'} dry_run=True
+2026-05-08T09:19:26+0530 INFO __main__ order_response body={'symbol': 'BTCUSDT', 'orderId': 'DRY-RUN', 'status': 'DRY_RUN', 'clientOrderId': 'dry-run', 'price': '0', 'avgPrice': '0', 'origQty': '0.001', 'executedQty': '0', 'side': 'BUY', 'type': 'MARKET', 'timeInForce': ''}

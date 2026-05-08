@@ -1,0 +1,13 @@
+.next
+node_modules
+out
+.env
+.env.local
+.env.*.local
+coverage
+dist
+*.tsbuildinfo
+dev-server.log
+__pycache__/
+*.pyc
+.venv/
